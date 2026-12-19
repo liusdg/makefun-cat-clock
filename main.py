@@ -1,7 +1,9 @@
 """World's Worst Alarm Clock - one caption-free gag, drawn with the standard library."""
 
 import os
+import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from render import render
 
 def choose_output_dir():
